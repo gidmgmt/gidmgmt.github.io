@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>GID product launch</title>
+<meta name="claude:search" content="Product launch page for the GID Management System, a construction management app. Play the launch film, pick a job (site engineer, project manager, executive), tap through real app screens on a phone and page through sample reports and slides. Dark green water look with lime type.">
+<meta name="description" content="Every site. Every team. One place. Watch the GID launch film and try the app."><meta property="og:type" content="website"><meta property="og:title" content="GID by Green In Design"><meta property="og:description" content="Every site. Every team. One place."><meta property="og:url" content="https://gidmgmt.github.io/launch/"><meta property="og:image" content="https://gidmgmt.github.io/launch/hero.jpg"><link rel="icon" href="logo.png"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#04150c;--deep:#0a2b18;--lime:#c9f27a;--ink:#f3fbf1;--soft:#b9d4c1}
+*{box-sizing:border-box;min-width:0;margin:0}body{background:var(--bg);color:var(--ink);font:500 17px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.04;letter-spacing:-.045em;font-weight:800;text-wrap:balance}h2{font-size:clamp(32px,5.2vw,58px)}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--lime);outline-offset:4px}.in{max-width:1240px;margin:auto;padding-inline:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;overflow:hidden;background:#04150c}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%;transform:translateX(22%) scale(1.06);transform-origin:right}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,21,12,.1) 55%,#04150c 98%),linear-gradient(90deg,#04150c 18%,rgba(4,21,12,.72) 42%,rgba(4,21,12,0) 78%)}
+.hero .in{position:relative;z-index:1;width:100%;padding-block:40px 54px}.hero h1{font-size:clamp(46px,9.4vw,124px)}.hero p{font-size:clamp(17px,2vw,22px);max-width:34em;margin:18px 0 28px;color:#dcefe0}
+.play{display:inline-flex;align-items:center;gap:16px;background:var(--lime);color:#0b2a18;font-weight:800;font-size:20px;letter-spacing:-.02em;padding:12px 28px 12px 12px;border-radius:99px;min-height:68px;transition:transform .2s}.play:hover{transform:scale(1.04)}.play i{width:46px;height:46px;border-radius:50%;background:#0b2a18;display:grid;place-items:center}.play small{font-weight:500;font-size:16px;opacity:.8}
+.film{background:#000}.film video{display:block;width:100%;max-height:92svh;margin:auto;background:#000}
+.bar{position:absolute;z-index:2;top:18px;left:0;right:0}.bar .in{padding-block:0;display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px;letter-spacing:-.04em}.bar img{width:42px}
+</style>
+<div id="top"><header class="hero"><div class="bar"><div class="in"><img src="logo.png" alt="GID logo">GID</div></div><img src="hero.jpg" alt=""><div class="in"><h1>Every site.<br>Every team.<br>One place.</h1><p>The management system built by Green In Design, for the people who build. Watch the film, then try your part of it.</p><button class="play" id="play"><i><svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1l16 9L1 19z" fill="#c9f27a"/></svg></i><span>Play the film <small>1:42, with sound</small></span></button></div></header></div>
+<style>
+.pick{padding-block:70px 30px}.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.roles button{position:relative;text-align:left;border-radius:28px;min-height:210px;padding:24px;overflow:hidden;background:var(--deep) center/cover;display:flex;flex-direction:column;justify-content:flex-end;transition:background-color .25s,color .25s,transform .25s}
+.roles b{font-size:clamp(20px,2.7vw,34px);line-height:1.05;letter-spacing:-.04em}.roles span{color:var(--soft);margin-top:8px;font-size:16px;line-height:1.35}
+.roles button:hover{transform:translateY(-4px)}.roles [aria-pressed=true]{background-color:var(--lime);color:#0b2a18}.roles [aria-pressed=true] span{color:#2c5134}
+@media(max-width:700px){.roles{gap:8px}.roles button{min-height:96px;padding:14px;border-radius:20px;justify-content:center}.roles span{display:none}.roles b{font-size:18px}.pick{padding-top:46px}}
+.try{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:clamp(24px,5vw,80px);align-items:center;padding-block:40px 70px}
+.say h3{font-size:clamp(30px,4.6vw,54px)}.say .now{font-size:clamp(20px,2.1vw,25px);line-height:1.35;margin:22px 0;min-height:4.1em;color:var(--ink);font-weight:700;letter-spacing:-.02em}
+.dots{display:flex;gap:7px;margin-bottom:24px}.dots i{height:7px;border-radius:9px;flex:1;max-width:64px;background:#1d4a2f}.dots i.on{background:var(--lime)}
+.act{display:flex;flex-wrap:wrap;gap:10px}.act button{min-height:50px;padding:0 24px;border-radius:99px;background:#174128;font-weight:700}.act button:hover{background:#215a38}.act .main{background:var(--lime);color:#0b2a18}
+.phone{position:relative;justify-self:center;width:min(100%,372px);padding:12px;border-radius:58px;background:linear-gradient(140deg,#33463c,#070d0a 30%,#0b120e 70%,#3a4f44);box-shadow:0 50px 90px rgba(0,0,0,.5)}
+.scr{position:relative;aspect-ratio:780/1688;border-radius:46px;overflow:hidden;background:#e8f3ea}.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.scr img.new{animation:up .38s cubic-bezier(.16,1,.3,1)}@keyframes up{from{transform:translateY(100%)}}.scr img.side{animation-name:side}@keyframes side{from{transform:translateX(60%);opacity:0}}
+.hot{position:absolute;border-radius:16px;box-shadow:0 0 0 3px #1f8a43,0 0 0 8px rgba(201,242,122,.85);animation:pu 1.3s ease-in-out infinite}@keyframes pu{50%{box-shadow:0 0 0 3px #1f8a43,0 0 0 17px rgba(201,242,122,.25)}}.hot.miss{animation:sh .35s}@keyframes sh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@media(max-width:860px){.try{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:26px}.say .now{min-height:3.9em;margin:14px 0}.dots{margin-bottom:14px}.phone{width:min(86vw,350px)}}
+</style>
+<section class="pick in"><h2>What do you do?</h2><div class="roles" id="roles"></div></section>
+<section class="try in" id="try"><div class="say"><h3 id="ttl"></h3><p class="now" id="now" aria-live="polite"></p><div class="dots" id="dots"></div><div class="act"><button class="main" id="clip">Watch this part</button><button id="back">Back</button><button id="again">Start again</button></div></div><div class="phone"><div class="scr" id="scr"></div></div></section>
+<style>
+.docs{background:var(--lime);color:#0b2a18;padding-block:70px}.dt{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 22px}.dt button{min-height:48px;padding:0 22px;border-radius:99px;background:rgba(11,42,24,.1);font-weight:700}.dt [aria-pressed=true]{background:#0b2a18;color:#fff}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(20px,calc((100vw - 1240px)/2 + 20px)) 26px;scrollbar-color:#0b2a18 transparent;scroll-padding-inline:max(20px,calc((100vw - 1240px)/2 + 20px))}
+.rail button{flex:none;scroll-snap-align:start;border-radius:12px;overflow:hidden;box-shadow:0 18px 36px rgba(20,60,10,.28);background:#fff}.rail img{display:block;height:min(64vh,560px);width:auto}.rail.wide img{height:min(44vh,400px)}@media(max-width:700px){.rail img{height:430px}.rail.wide img{height:auto;width:84vw}}
+.nav{display:flex;gap:10px;align-items:center}.nav button{width:52px;height:52px;border-radius:50%;background:#0b2a18;color:#fff;font-size:22px}.nav span{font-weight:700}
+.end{padding:80px 0 60px;text-align:center}.end img{width:120px}.end h2{margin:18px 0 10px}.end p{color:var(--soft)}
+dialog{border:0;padding:0;background:rgba(2,12,7,.96);color:#fff;width:100vw;height:100dvh;max-width:none;max-height:none}dialog .x{position:fixed;right:16px;top:16px;z-index:3;width:52px;height:52px;border-radius:50%;background:#fff;color:#0b2a18;font-size:24px;font-weight:800}
+#big{overflow:auto}#big img{display:block;margin:auto;width:min(1000px,100%);height:auto}#vid video{width:100%;height:100%;object-fit:contain}
+</style>
+<section class="docs"><div class="in"><h2 id="dh"></h2><div class="dt" id="dt"></div></div><div class="rail" id="rail" tabindex="0" aria-label="Pages of the sample document"></div><div class="in nav"><button id="pv" aria-label="Previous page">←</button><button id="nx" aria-label="Next page">→</button><span>Tap a page to read it full size.</span></div></section>
+<footer class="end in"><img src="logo.png" alt=""><h2>Built by Green In Design</h2><p>All names, projects, photos and amounts on this page are samples.</p></footer>
+<dialog id="vid"><button class="x" aria-label="Close">✕</button></dialog><dialog id="big"><button class="x" aria-label="Close">✕</button></dialog>
+<script>
+{
+const STEPS={"site": [["site0", [31, 292.6, 328, 52], "08:20 on site. Tap Send Morning report."], ["site1", [23, 437.2, 344, 40], "GID already knows you are on site. Tap Add trade to count your team."], ["site2", [23, 529.2, 344, 46], "23 workers counted. Tap Choose Files to add photos."], ["site3", [23, 781.0, 344, 44], "Photos are in. Tap Send morning report."], ["site4", null, "Sent at 08:20. The office already has it."]], "pm": [["pm0", [19, 177.6, 124.6, 40], "The week is over. Tap Weekly."], ["pm1", [14, 286.6, 161.2, 44], "Tap New weekly report."], ["pm2", [205.9, 781, 161.1, 44], "Choose the project and week. Tap Start."], ["pm3", [23, 791, 344, 44], "The text is already written from the daily reports. Tap Save and preview."], ["pm4", [116.2, 687, 136.4, 44], "Everything is in it, with the S-curve. Tap PDF English to see the pages below."]], "md": [["md0", [28, 400.2, 231.5, 44], "07:40. Everything in one page. Tap 1 approval waiting."], ["md1", [14, 369.9, 362, 231], "One payment needs you. Tap it."], ["md2", [121.4, 780.5, 105.6, 44], "The PM and QS have checked it. Tap Approve."], ["md3", [195.5, 781, 171.5, 44], "Add a comment if you want. Tap Confirm."], ["md4", [159.1, 399.8, 71.4, 44], "Approved. Finance can pay it now. Tap Money."], ["md5", null, "What comes in, what goes out, for every project."]]};
+const pages=(n,k,pad)=>Array.from({length:k},(_,i)=>`d/${n}-${String(i+1).padStart(pad||1,'0')}.jpg`);
+const R={
+ site:{name:'Site engineer',line:'Reports, photos and checks from the phone.',title:'Send the morning report from the site.',clip:'clip-site.mp4',dh:'One form in. These come out.',docs:[['Daily report',pages('daily',2)],['Site visit report',pages('svr',3)],['Site visit slides',pages('svr_slides',9),1],['Site assessment',pages('sa',3,2)],['Assessment slides',pages('sa_slides',9),1]]},
+ pm:{name:'Project manager',line:'The weekly report drafts itself.',title:'Your weekly report is already written.',clip:'clip-pm.mp4',dh:'Ready for the client.',docs:[['Weekly report',pages('weekly',3)],['In Khmer',pages('weekly_km',3)],['Weekly slides',pages('wk_slides',11,2),1]]},
+ md:{name:'Executive',line:'Every project and every dollar on one page.',title:'Run the company from one page.',clip:'clip-md.mp4',dh:'What lands on your desk.',docs:[['Weekly slides',pages('wk_slides',11,2),1],['Weekly report',pages('weekly',3)],['Site visit slides',pages('svr_slides',9),1]]}};
+const $=i=>document.getElementById(i);let role='site',k=0;
+$('roles').innerHTML=Object.entries(R).map(([id,r])=>`<button data-r="${id}"><b>${r.name}</b><span>${r.line}</span></button>`).join('');
+const show=(dir)=>{const L=STEPS[role],[n,b,t]=L[k];$('now').textContent=t;$('dots').innerHTML=L.map((_,i)=>`<i class="${i<=k?'on':''}"></i>`).join('');
+ const s=$('scr');s.querySelector('.hot')?.remove();const old=[...s.querySelectorAll('img')];const im=new Image();im.alt='App screen: '+t;im.src=n+'.jpg';if(dir&&old.length)im.className='new'+(dir<0?' side':'');s.append(im);setTimeout(()=>old.forEach(o=>o.remove()),dir?420:0);
+ if(b){const h=document.createElement('button');h.className='hot';h.setAttribute('aria-label',t);h.style.cssText=`left:${b[0]/3.9}%;top:${b[1]/8.44}%;width:${b[2]/3.9}%;height:${b[3]/8.44}%`;h.onclick=e=>{e.stopPropagation();if(k<L.length-1){k++;show(1)}else{$('dh').scrollIntoView({behavior:'smooth',block:'center'})}};s.append(h)}
+ $('back').disabled=!k;$('back').style.opacity=k?1:.4;if(L[k+1])new Image().src=L[k+1][0]+'.jpg'};
+$('scr').onclick=()=>{const h=$('scr').querySelector('.hot');if(h){h.classList.remove('miss');void h.offsetWidth;h.classList.add('miss')}};
+$('back').onclick=()=>{if(k){k--;show(-1)}};$('again').onclick=()=>{k=0;show(-1)};
+const doc=i=>{const d=R[role].docs[i];[...$('dt').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const r=$('rail');r.classList.toggle('wide',!!d[2]);r.innerHTML=d[1].map((p,j)=>`<button data-p="${p}" aria-label="Open page ${j+1}"><img src="${p}" alt="${d[0]}, page ${j+1}" width="${d[2]?1100:1000}" height="${d[2]?619:1414}" loading="lazy"></button>`).join('');r.scrollLeft=0};
+const pick=(id)=>{role=id;k=0;[...$('roles').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===id));const r=R[id];$('ttl').textContent=r.title;$('dh').textContent=r.dh;$('dt').innerHTML=r.docs.map((d,i)=>`<button data-i="${i}">${d[0]}</button>`).join('');doc(0);show(0)};
+$('roles').onclick=e=>{const b=e.target.closest('button');if(b){pick(b.dataset.r);$('try').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}};
+$('dt').onclick=e=>{const b=e.target.closest('button');if(b)doc(+b.dataset.i)};
+const mv=d=>{const r=$('rail'),w=(r.firstElementChild?.offsetWidth||300)+18;r.scrollBy({left:d*w,behavior:'smooth'})};$('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);$('rail').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();mv(e.key==='ArrowRight'?1:-1)}};
+$('rail').onclick=e=>{const b=e.target.closest('button');if(!b)return;const D=$('big');D.querySelector('img')?.remove();const i=new Image();i.src=b.dataset.p;i.alt='Sample page, full size';D.append(i);D.showModal();D.scrollTop=0};
+const play=src=>{const D=$('vid');D.querySelector('video')?.remove();const v=document.createElement('video');v.src=src;v.controls=true;v.playsInline=true;v.onended=()=>D.close();D.append(v);D.showModal();v.play().catch(()=>{})};
+$('play').onclick=()=>play(innerHeight>innerWidth?'film-tall.mp4':'film-wide.mp4');$('clip').onclick=()=>play(innerHeight>innerWidth?R[role].clip.replace('.mp4','-tall.mp4'):R[role].clip);
+for(const id of['vid','big']){const D=$(id);D.querySelector('.x').onclick=()=>D.close();D.addEventListener('close',()=>{D.querySelector('video')?.pause();D.querySelector('video')?.remove()})}
+pick('site');
+}
+</script></body></html>
